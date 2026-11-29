@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastTrack Tech UG | Final Year Projects, Web Systems & CVs — Delivered Fast.</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0B0F19',
+            card: '#111827',
+            borderDark: '#1F2937',
+            emeraldAccent: '#10B981',
+            cyanAccent: '#38BDF8',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-obsidian text-slate-200 font-sans antialiased selection:bg-emeraldAccent/30 selection:text-emerald-200 overflow-x-hidden">
+
+  <!-- Background Ambient Glow -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-emeraldAccent/10 rounded-full blur-3xl"></div>
+    <div class="absolute top-1/3 -right-40 w-96 h-96 bg-cyanAccent/10 rounded-full blur-3xl"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-borderDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emeraldAccent to-cyanAccent flex items-center justify-center text-obsidian font-display font-extrabold text-lg shadow-lg shadow-emeraldAccent/20 group-hover:scale-105 transition-transform">
+            FT
+          </div>
+          <div>
+            <span class="font-display font-bold text-white text-lg tracking-tight block leading-none">FastTrack Tech UG</span>
+            <span class="text-[11px] text-emeraldAccent font-medium tracking-wider uppercase">Delivered Fast • Uganda</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+          <a href="#services" class="hover:text-emeraldAccent transition-colors">Services</a>
+          <a href="#portfolio" class="hover:text-emeraldAccent transition-colors">Portfolio</a>
+          <a href="#process" class="hover:text-emeraldAccent transition-colors">How It Works</a>
+          <a href="#faq" class="hover:text-emeraldAccent transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="hidden sm:flex items-center gap-3">
+          <button onclick="openSetupModal()" class="text-xs font-medium text-slate-400 hover:text-cyanAccent border border-borderDark hover:border-cyanAccent/40 bg-card/80 px-3 py-2 rounded-xl transition-all flex items-center gap-1.5" title="Configure your receiving email">
+            <i class="fa-solid fa-envelope-circle-check text-cyanAccent"></i>
+            <span>Email Setup</span>
+          </button>
+          <a href="#contact" class="bg-emeraldAccent hover:bg-emerald-400 text-obsidian font-semibold text-sm px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-emeraldAccent/20">
+            Start a Project
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-card border border-borderDark text-slate-300 hover:text-white">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-card border-b border-borderDark px-4 pt-3 pb-5 space-y-3">
+      <a href="#services" class="block py-2 px-3 rounded-lg text-slate-300 hover:bg-obsidian hover:text-emeraldAccent font-medium">Services</a>
+      <a href="#portfolio" class="block py-2 px-3 rounded-lg text-slate-300 hover:bg-obsidian hover:text-emeraldAccent font-medium">Portfolio</a>
+      <a href="#process" class="block py-2 px-3 rounded-lg text-slate-300 hover:bg-obsidian hover:text-emeraldAccent font-medium">How It Works</a>
+      <a href="#faq" class="block py-2 px-3 rounded-lg text-slate-300 hover:bg-obsidian hover:text-emeraldAccent font-medium">FAQ</a>
+      <div class="pt-2 flex flex-col gap-2">
+        <button onclick="openSetupModal()" class="w-full py-2.5 px-4 rounded-xl border border-borderDark text-cyanAccent text-sm font-medium flex items-center justify-center gap-2">
+          <i class="fa-solid fa-gear"></i> Configure Email Forwarding
+        </button>
+        <a href="#contact" class="w-full py-2.5 px-4 rounded-xl bg-emeraldAccent text-obsidian text-center font-semibold text-sm">
+          Start a Project
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- 1. HERO SECTION -->
+    <section class="pt-14 pb-20 sm:pt-24 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emeraldAccent/10 border border-emeraldAccent/30 text-emeraldAccent text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-emeraldAccent animate-pulse"></span>
+            Final Year Projects, Web Systems & CVs — Delivered Fast.
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.12] mb-6">
+            Beat Your Deadline: <span class="text-transparent bg-clip-text bg-gradient-to-r from-emeraldAccent to-cyanAccent">Final Year Projects</span> & Web Systems Built Fast
+          </h1>
+
+          <p class="text-slate-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
+            Final Year Projects, Web Systems & CVs — Delivered Fast. End-to-end software development, system documentation, database design, and 1-on-1 code walkthroughs for university students and businesses across Uganda.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#contact" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-emeraldAccent hover:bg-emerald-400 text-obsidian font-bold text-base transition-all shadow-lg shadow-emeraldAccent/25 flex items-center justify-center gap-2.5">
+              <span>Start Your Project Today</span>
+              <i class="fa-solid fa-bolt"></i>
+            </a>
+            <a id="heroCallBtn" href="tel:+256766492258" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-card hover:bg-slate-800 border border-borderDark text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+              <i class="fa-solid fa-phone text-cyanAccent"></i>
+              <span>Direct Calls Only: 0766492258</span>
+            </a>
+          </div>
+
+          <!-- Trust Highlights -->
+          <div class="mt-10 pt-8 border-t border-borderDark/80 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-white">100%</p>
+              <p class="text-xs text-slate-400 mt-0.5">Code Walkthroughs</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-emeraldAccent">24h</p>
+              <p class="text-xs text-slate-400 mt-0.5">Quote Turnaround</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-cyanAccent">SRS + App</p>
+              <p class="text-xs text-slate-400 mt-0.5">Complete Delivery</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card (System Preview Mockup) -->
+        <div class="lg:col-span-5">
+          <div class="bg-card border border-borderDark rounded-2xl p-6 shadow-2xl relative">
+            <div class="flex items-center justify-between pb-4 mb-5 border-b border-borderDark">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                <span class="w-3 h-3 rounded-full bg-emeraldAccent"></span>
+              </div>
+              <span class="text-xs font-mono text-slate-400 bg-obsidian px-2.5 py-1 rounded-md border border-borderDark">
+                project_delivery_bundle.zip
+              </span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-xl bg-obsidian border border-borderDark flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-emeraldAccent/15 text-emeraldAccent flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-white text-sm">Full Source Code + Database</h3>
+                  <p class="text-xs text-slate-400 mt-1">Clean, commented HTML/JS, React, PHP/Laravel, or Python + SQL schemas ready for local or cloud hosting.</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-obsidian border border-borderDark flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-cyanAccent/15 text-cyanAccent flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-file-lines"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-white text-sm">Proposal, SRS & Chapter 1–5 Docs</h3>
+                  <p class="text-xs text-slate-400 mt-1">UML diagrams, ERD database schemas, flowcharts, and formatted university project reports.</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-obsidian border border-borderDark flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-lg bg-purple-500/15 text-purple-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-chalkboard-user"></i>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-white text-sm">1-on-1 Defense Coaching</h3>
+                  <p class="text-xs text-slate-400 mt-1">Walk through every function and database table so you present confidently to your panel.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-borderDark flex items-center justify-between text-xs">
+              <span class="text-slate-400">Direct Email & WhatsApp Support</span>
+              <a href="#contact" class="text-emeraldAccent font-semibold hover:underline">Request a Quote &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICES GRID -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-borderDark/70">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-emeraldAccent font-semibold text-xs uppercase tracking-widest">What I Offer</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Specialized IT & Development Services</h2>
+        <p class="text-slate-400 mt-3 text-sm sm:text-base">
+          Whether you need a complete final-year software prototype or a fast, responsive website for your growing business, every deliverable is built for reliability.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+        <!-- Service 1 -->
+        <div class="bg-card border border-borderDark hover:border-emeraldAccent/50 rounded-2xl p-7 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-emeraldAccent/15 text-emeraldAccent flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">Final Year IT & Software Projects</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Custom web applications, mobile prototypes, database architectures (MySQL / Supabase), USSD/SMS integrations, complete system documentation, and step-by-step source code walkthroughs.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">MySQL / Supabase</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">USSD & SMS APIs</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Code Walkthrough</span>
+          </div>
+          <a href="#contact" onclick="selectService('Final Year Project')" class="inline-flex items-center gap-2 text-sm font-semibold text-emeraldAccent hover:text-emerald-300">
+            <span>Inquire About Final Year Project</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-card border border-borderDark hover:border-cyanAccent/50 rounded-2xl p-7 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-cyanAccent/15 text-cyanAccent flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">Custom Web & App Development</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Modern, mobile-first responsive websites, school & business management portals, and installable Progressive Web Apps (PWAs) designed to convert visitors into paying clients.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Business Portals</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Progressive Web Apps</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Responsive UI</span>
+          </div>
+          <a href="#contact" onclick="selectService('Web/App Development')" class="inline-flex items-center gap-2 text-sm font-semibold text-cyanAccent hover:text-cyan-300">
+            <span>Request Web Development</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-card border border-borderDark hover:border-emeraldAccent/50 rounded-2xl p-7 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-emeraldAccent/15 text-emeraldAccent flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-server"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">Database & Network Setup</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Local server configuration (XAMPP / WAMP), live cloud deployment (Netlify, Render, Vercel), relational database normalization, and remote PC/network troubleshooting.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">XAMPP Local Servers</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Netlify & Render</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Tech Support</span>
+          </div>
+          <a href="#contact" onclick="selectService('Database/Network Setup')" class="inline-flex items-center gap-2 text-sm font-semibold text-emeraldAccent hover:text-emerald-300">
+            <span>Book Setup & Support</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-card border border-borderDark hover:border-cyanAccent/50 rounded-2xl p-7 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-cyanAccent/15 text-cyanAccent flex items-center justify-center text-xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-file-signature"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2.5">CVs, Proposals & Tech Documentation</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Well-structured System Requirement Specifications (SRS), academic concept papers, final project proposals, and clean executive CVs tailored for tech and corporate roles.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">SRS Documents</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Project Proposals</span>
+            <span class="text-xs bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-lg">Modern CVs</span>
+          </div>
+          <a href="#contact" onclick="selectService('Proposal/Documentation')" class="inline-flex items-center gap-2 text-sm font-semibold text-cyanAccent hover:text-cyan-300">
+            <span>Order Documentation</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED WORK / PORTFOLIO SHOWCASE -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-borderDark/70">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-cyanAccent font-semibold text-xs uppercase tracking-widest">Featured Builds</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Sample Projects & Prototypes</h2>
+          <p class="text-slate-400 mt-2 text-sm sm:text-base max-w-xl">
+            Explore real-world architectures and student-ready software prototypes built for African connectivity, mobile money workflows, and offline resilience.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="inline-flex flex-wrap gap-2 bg-card p-1.5 rounded-xl border border-borderDark self-start">
+          <button onclick="filterPortfolio('all', this)" class="filter-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-emeraldAccent text-obsidian transition-all">
+            All Projects
+          </button>
+          <button onclick="filterPortfolio('web', this)" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition-all">
+            Web & PWA
+          </button>
+          <button onclick="filterPortfolio('systems', this)" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition-all">
+            Systems & APIs
+          </button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div id="portfolioGrid" class="grid md:grid-cols-2 gap-6 lg:gap-8">
+        <!-- Project 1: Bustrack Pro -->
+        <article data-category="web" class="project-card bg-card border border-borderDark rounded-2xl overflow-hidden flex flex-col justify-between hover:border-emeraldAccent/40 transition-all">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-slate-900 via-emerald-950/50 to-obsidian p-6 flex flex-col justify-between border-b border-borderDark relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-emeraldAccent/20 text-emeraldAccent border border-emeraldAccent/30">Web & PWA</span>
+                <i class="fa-solid fa-bus text-2xl text-emeraldAccent/70"></i>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-display font-bold text-xl text-white">Bustrack Pro</h3>
+                <p class="text-xs text-slate-300 mt-0.5">Inter-City Fleet & Passenger Booking System</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                Real-time route scheduling, seat reservation, digital ticket QR verification, and operator revenue dashboard tailored for regional bus companies.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-cyanAccent px-2.5 py-1 rounded-md">JavaScript</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-emeraldAccent px-2.5 py-1 rounded-md">Supabase / SQL</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-md">Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 py-4 bg-obsidian/50 border-t border-borderDark flex items-center justify-between">
+            <span class="text-xs text-slate-400">Includes SRS + ERD</span>
+            <a href="#contact" onclick="prefillProject('Bustrack Pro Fleet System')" class="text-xs font-semibold text-emeraldAccent hover:underline">
+              Request Similar System &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: GroupPurse -->
+        <article data-category="web" class="project-card bg-card border border-borderDark rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyanAccent/40 transition-all">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-slate-900 via-cyan-950/50 to-obsidian p-6 flex flex-col justify-between border-b border-borderDark relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-cyanAccent/20 text-cyanAccent border border-cyanAccent/30">Web & PWA</span>
+                <i class="fa-solid fa-wallet text-2xl text-cyanAccent/70"></i>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-display font-bold text-xl text-white">GroupPurse Savings PWA</h3>
+                <p class="text-xs text-slate-300 mt-0.5">SACCO & Chama Digital Ledger Platform</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                Transparent savings group tracker featuring member contribution logs, automated loan interest calculations, mobile-friendly statements, and offline caching.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-cyanAccent px-2.5 py-1 rounded-md">PWA / Service Worker</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-emeraldAccent px-2.5 py-1 rounded-md">MySQL / PHP</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-md">Chart.js</span>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 py-4 bg-obsidian/50 border-t border-borderDark flex items-center justify-between">
+            <span class="text-xs text-slate-400">FinTech / SACCO Module</span>
+            <a href="#contact" onclick="prefillProject('GroupPurse Savings PWA')" class="text-xs font-semibold text-cyanAccent hover:underline">
+              Request Similar System &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: USSD/SMS Gateway Prototype -->
+        <article data-category="systems" class="project-card bg-card border border-borderDark rounded-2xl overflow-hidden flex flex-col justify-between hover:border-emeraldAccent/40 transition-all">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-slate-900 via-emerald-950/40 to-obsidian p-6 flex flex-col justify-between border-b border-borderDark relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-emeraldAccent/20 text-emeraldAccent border border-emeraldAccent/30">Systems & APIs</span>
+                <i class="fa-solid fa-tower-broadcast text-2xl text-emeraldAccent/70"></i>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-display font-bold text-xl text-white">USSD & SMS Service Gateway</h3>
+                <p class="text-xs text-slate-300 mt-0.5">Offline Feature-Phone Query & Alert Engine</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                Interactive USSD menu session handler (*123#) paired with automated bulk SMS notifications—ideal for rural healthcare, student results, or utility billing projects.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-emeraldAccent px-2.5 py-1 rounded-md">Africa's Talking API</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-cyanAccent px-2.5 py-1 rounded-md">Node.js / PHP</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-md">REST Webhooks</span>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 py-4 bg-obsidian/50 border-t border-borderDark flex items-center justify-between">
+            <span class="text-xs text-slate-400">High-Scoring Final Year Topic</span>
+            <a href="#contact" onclick="prefillProject('USSD & SMS Gateway System')" class="text-xs font-semibold text-emeraldAccent hover:underline">
+              Request Similar System &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4: AI Crop Advisory Concept -->
+        <article data-category="systems" class="project-card bg-card border border-borderDark rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyanAccent/40 transition-all">
+          <div>
+            <div class="h-44 bg-gradient-to-br from-slate-900 via-cyan-950/40 to-obsidian p-6 flex flex-col justify-between border-b border-borderDark relative overflow-hidden">
+              <div class="flex items-center justify-between relative z-10">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-cyanAccent/20 text-cyanAccent border border-cyanAccent/30">Systems & APIs</span>
+                <i class="fa-solid fa-seedling text-2xl text-cyanAccent/70"></i>
+              </div>
+              <div class="relative z-10">
+                <h3 class="font-display font-bold text-xl text-white">AgriSense Crop Advisory</h3>
+                <p class="text-xs text-slate-300 mt-0.5">Smart Crop Diagnostics & Market Price Portal</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                Web-based agricultural decision-support system enabling farmers to diagnose common crop diseases, check regional produce prices, and receive weather advisories.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-cyanAccent px-2.5 py-1 rounded-md">Python / Flask</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-emeraldAccent px-2.5 py-1 rounded-md">REST API</span>
+                <span class="text-xs font-mono bg-obsidian border border-borderDark text-slate-300 px-2.5 py-1 rounded-md">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="px-6 py-4 bg-obsidian/50 border-t border-borderDark flex items-center justify-between">
+            <span class="text-xs text-slate-400">AgriTech Prototype</span>
+            <a href="#contact" onclick="prefillProject('AgriSense Crop Advisory System')" class="text-xs font-semibold text-cyanAccent hover:underline">
+              Request Similar System &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS (3-STEP PROCESS) -->
+    <section id="process" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-borderDark/70">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-emeraldAccent font-semibold text-xs uppercase tracking-widest">Simple Workflow</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">How We Work Together</h2>
+        <p class="text-slate-400 mt-3 text-sm sm:text-base">
+          Clear communication from day one—no guesswork, no hidden fees, and structured milestones until final delivery.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Step 1 -->
+        <div class="bg-card border border-borderDark rounded-2xl p-7 relative">
+          <div class="w-11 h-11 rounded-xl bg-emeraldAccent text-obsidian font-display font-extrabold text-lg flex items-center justify-center mb-5">
+            1
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Submit Project Details</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Fill out the inquiry form below with your project topic, required features, deadline, and budget range—or send a quick message on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-card border border-borderDark rounded-2xl p-7 relative">
+          <div class="w-11 h-11 rounded-xl bg-cyanAccent text-obsidian font-display font-extrabold text-lg flex items-center justify-center mb-5">
+            2
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Free Consultation & Quote via Email</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            I review your requirements and reply directly to your email with a clear technical breakdown, timeline, and transparent quote in UGX.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-card border border-borderDark rounded-2xl p-7 relative">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-r from-emeraldAccent to-cyanAccent text-obsidian font-display font-extrabold text-lg flex items-center justify-center mb-5">
+            3
+          </div>
+          <h3 class="font-display font-bold text-lg text-white mb-2">Build, Review & Delivery</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Receive regular progress demos, test the system live, get your full source code + documentation, and complete a 1-on-1 walkthrough session.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CLIENT INQUIRY & MESSAGING FORM (EMAIL FORWARDING READY) -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-borderDark/70">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Info Panel -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-cyanAccent font-semibold text-xs uppercase tracking-widest">Fast Response Channels</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Send Your Project Message</h2>
+            <p class="text-slate-400 mt-3 text-sm sm:text-base leading-relaxed">
+              Submit your inquiry using the form. Your message goes straight to our email inbox, and we reply directly to your email address with a tailored plan and quote.
+            </p>
+          </div>
+
+          <!-- Dedicated Communication Channels Card -->
+          <div class="bg-gradient-to-br from-emerald-950/60 to-card border border-emeraldAccent/30 rounded-2xl p-6 space-y-4">
+            <div class="flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emeraldAccent text-obsidian flex items-center justify-center text-xl shrink-0">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emeraldAccent/20 text-emeraldAccent mb-0.5">WhatsApp Messages Only</span>
+                <h3 class="font-display font-bold text-white text-base">0783816444</h3>
+              </div>
+            </div>
+            <p class="text-slate-300 text-xs leading-relaxed">
+              Send project briefs, voice notes, or urgent requirements on WhatsApp. <strong>Note:</strong> This line is strictly for WhatsApp messages only.
+            </p>
+            <a id="whatsappDirectBtn" href="https://wa.me/256783816444?text=Hello%20FastTrack%20Tech%20UG%2C%20I%20would%20like%20to%20inquire%20about%20a%20project." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-5 rounded-xl bg-emeraldAccent hover:bg-emerald-400 text-obsidian font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-emeraldAccent/20">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>WhatsApp Messages Only: 0783816444</span>
+            </a>
+
+            <div class="pt-3 border-t border-borderDark/80">
+              <div class="flex items-center justify-between gap-3 mb-2">
+                <div>
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-cyanAccent/20 text-cyanAccent mb-0.5">Direct Calls Only</span>
+                  <p class="font-display font-bold text-white text-base">0766492258</p>
+                </div>
+                <a id="directCallBtn" href="tel:+256766492258" class="px-4 py-2.5 rounded-xl bg-cyanAccent hover:bg-sky-300 text-obsidian font-bold text-xs transition-all flex items-center gap-2 shrink-0">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>Call Now</span>
+                </a>
+              </div>
+              <p class="text-slate-400 text-xs">
+                Need to speak right away? Call <strong>0766492258</strong> (Direct Calls Only).
+              </p>
+            </div>
+          </div>
+
+          <!-- Direct Contact Details -->
+          <div class="bg-card border border-borderDark rounded-2xl p-6 space-y-4">
+            <div class="flex items-center gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-obsidian border border-borderDark text-cyanAccent flex items-center justify-center">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Official Email Inquiries</p>
+                <a id="displayOwnerEmail" href="mailto:edemajoel692@gmail.com" class="text-sm font-medium text-white hover:text-cyanAccent transition-colors">edemajoel692@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-obsidian border border-borderDark text-emeraldAccent flex items-center justify-center">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Location & Remote Coverage</p>
+                <p class="text-sm font-medium text-white">Kampala, Uganda (Serving All Universities)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Owner Setup Notice Banner -->
+          <div id="setupBanner" class="bg-emeraldAccent/10 border border-emeraldAccent/30 rounded-2xl p-4 text-xs text-slate-300">
+            <div class="flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-emeraldAccent text-sm mt-0.5"></i>
+              <div>
+                <p class="font-semibold text-white">Direct On-Site Email Delivery Active</p>
+                <p class="mt-1 text-slate-300 leading-relaxed">
+                  All inquiries submitted on this form are delivered silently in the background to <span class="text-cyanAccent font-semibold">edemajoel692@gmail.com</span>—clients never leave your website.
+                </p>
+                <button onclick="openSetupModal()" class="mt-2.5 inline-flex items-center gap-1.5 text-cyanAccent font-semibold hover:underline">
+                  <i class="fa-solid fa-sliders"></i>
+                  <span>Optional Web3Forms Key Override &rarr;</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form Container -->
+        <div class="lg:col-span-7">
+          <div class="bg-card border border-borderDark rounded-2xl p-6 sm:p-8 shadow-2xl">
+            <form id="inquiryForm" method="POST" class="space-y-5">
+              <!-- Optional Web3Forms Override Key (Defaults to instant FormSubmit.co AJAX delivery) -->
+              <input type="hidden" name="access_key" id="web3AccessKey" value="" />
+              <input type="hidden" name="subject" value="New Project Inquiry — FastTrack Tech UG" />
+              <input type="hidden" name="from_name" value="FastTrack Tech UG Website" />
+              <!-- replyto field ensures hitting Reply in Gmail sends directly to the client's email -->
+              <input type="hidden" name="replyto" id="replyToHidden" value="" />
+              <!-- Honeypot Spam Protection -->
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <!-- Client Full Name -->
+                <div>
+                  <label for="clientName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Your Full Name <span class="text-emeraldAccent">*</span>
+                  </label>
+                  <input type="text" id="clientName" name="name" required placeholder="e.g., Sarah Namukasa"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emeraldAccent transition-colors" />
+                </div>
+
+                <!-- Client Email Address -->
+                <div>
+                  <label for="clientEmail" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Your Email Address <span class="text-emeraldAccent">*</span>
+                  </label>
+                  <input type="email" id="clientEmail" name="email" required placeholder="you@example.com"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emeraldAccent transition-colors" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <!-- Phone / WhatsApp Number (Optional) -->
+                <div>
+                  <label for="clientPhone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Phone / WhatsApp <span class="text-slate-500 font-normal">(Optional)</span>
+                  </label>
+                  <input type="tel" id="clientPhone" name="phone" placeholder="e.g., +256 770 123 456"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emeraldAccent transition-colors" />
+                </div>
+
+                <!-- Service Category Dropdown -->
+                <div>
+                  <label for="serviceCategory" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Service Category <span class="text-emeraldAccent">*</span>
+                  </label>
+                  <select id="serviceCategory" name="service_category" required
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white text-sm focus:outline-none focus:border-emeraldAccent transition-colors">
+                    <option value="Final Year Project">Final Year IT / Software Project</option>
+                    <option value="Web/App Development">Custom Web / App Development</option>
+                    <option value="Database/Network Setup">Database & Network Setup</option>
+                    <option value="Proposal/Documentation">CVs, Proposals & SRS Documentation</option>
+                    <option value="Other">Other Tech Support / Inquiry</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <!-- Project Budget Range (UGX) -->
+                <div>
+                  <label for="budgetRange" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Estimated Budget (UGX) <span class="text-emeraldAccent">*</span>
+                  </label>
+                  <select id="budgetRange" name="budget_ugx" required
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white text-sm focus:outline-none focus:border-emeraldAccent transition-colors">
+                    <option value="15,000 - 50,000 UGX">15,000 – 50,000 UGX (Docs / Quick Fix)</option>
+                    <option value="50,000 - 150,000 UGX">50,000 – 150,000 UGX (Proposal / Prototype)</option>
+                    <option value="150,000 - 350,000 UGX" selected>150,000 – 350,000 UGX (Full Final Year System)</option>
+                    <option value="350,000 - 700,000+ UGX">350,000 – 700,000+ UGX (Custom Web / Business App)</option>
+                    <option value="Flexible / Need Quote">Flexible / Need Quote First</option>
+                  </select>
+                </div>
+
+                <!-- Deadline / Timeline -->
+                <div>
+                  <label for="deadline" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Target Deadline / Timeline <span class="text-emeraldAccent">*</span>
+                  </label>
+                  <input type="text" id="deadline" name="deadline" required placeholder="e.g., Within 5 days / Next Friday"
+                    class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emeraldAccent transition-colors" />
+                </div>
+              </div>
+
+              <!-- Detailed Project Message -->
+              <div>
+                <label for="projectMessage" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Detailed Project Description <span class="text-emeraldAccent">*</span>
+                </label>
+                <textarea id="projectMessage" name="message" rows="4" required
+                  placeholder="Describe your project topic, required features (e.g., login roles, database tables, USSD/SMS, documentation chapters), or website goals..."
+                  class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderDark text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emeraldAccent transition-colors resize-y"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" id="submitBtn"
+                class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-emeraldAccent to-cyanAccent hover:opacity-95 text-obsidian font-display font-bold text-base transition-all shadow-lg shadow-emeraldAccent/20 flex items-center justify-center gap-2.5">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Send Inquiry Directly</span>
+              </button>
+
+              <p class="text-center text-xs text-slate-400">
+                <i class="fa-solid fa-lock text-emeraldAccent mr-1"></i>
+                Submitted directly on this page — we reply straight to your email address.
+              </p>
+            </form>
+
+            <!-- On-Page Confirmation & Feedback Card (Replaces alert / external redirects) -->
+            <div id="formFeedback" class="hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ ACCORDION -->
+    <section id="faq" class="py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto border-t border-borderDark/70">
+      <div class="text-center mb-12">
+        <span class="text-emeraldAccent font-semibold text-xs uppercase tracking-widest">Common Questions</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Frequently Asked Questions</h2>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+          Everything students and business clients ask before starting a project.
+        </p>
+      </div>
+
+      <div class="space-y-4" id="faqContainer">
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-card border border-borderDark rounded-2xl overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-800/40 transition-colors">
+            <span class="font-display font-semibold text-white text-base">Do you explain the code so I am ready for my project defense?</span>
+            <i class="fa-solid fa-chevron-down text-emeraldAccent transition-transform duration-200"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-400 text-sm leading-relaxed border-t border-borderDark/60 pt-4">
+            Yes, 100%. Every final year software project includes well-commented source code plus a dedicated 1-on-1 walkthrough session (via Google Meet, Zoom, or in person) where I explain how the frontend, backend logic, and database tables connect so you can answer any panel question with confidence.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-card border border-borderDark rounded-2xl overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-800/40 transition-colors">
+            <span class="font-display font-semibold text-white text-base">How fast can you deliver a project or website?</span>
+            <i class="fa-solid fa-chevron-down text-emeraldAccent transition-transform duration-200"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-400 text-sm leading-relaxed border-t border-borderDark/60 pt-4">
+            Project proposals, SRS documents, and CVs take <strong>24 to 48 hours</strong>. Complete final-year web/database prototypes or business websites typically take <strong>3 to 10 days</strong> depending on feature complexity and API integrations. Urgent express delivery is also available.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-card border border-borderDark rounded-2xl overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-800/40 transition-colors">
+            <span class="font-display font-semibold text-white text-base">How do payments work?</span>
+            <i class="fa-solid fa-chevron-down text-emeraldAccent transition-transform duration-200"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-400 text-sm leading-relaxed border-t border-borderDark/60 pt-4">
+            Payments are milestone-based for your peace of mind. Once we agree on the quote via email, a <strong>50% deposit</strong> initiates development, and the remaining <strong>50% balance</strong> is paid upon live demo verification right before final source code and documentation handover. MTN MoMo, Airtel Money, and bank transfers are accepted.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-card border border-borderDark rounded-2xl overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-800/40 transition-colors">
+            <span class="font-display font-semibold text-white text-base">Can you help host my system online or set it up on my laptop?</span>
+            <i class="fa-solid fa-chevron-down text-emeraldAccent transition-transform duration-200"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-400 text-sm leading-relaxed border-t border-borderDark/60 pt-4">
+            Absolutely. I can configure XAMPP/local databases directly on your machine or deploy your web application live to cloud platforms like Netlify, Render, or Supabase so your supervisor can test it from any browser.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="border-t border-borderDark bg-card/60 py-12 px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emeraldAccent to-cyanAccent flex items-center justify-center text-obsidian font-display font-extrabold text-base">
+          FT
+        </div>
+        <div>
+          <p class="font-display font-bold text-white text-base">FastTrack Tech UG</p>
+          <p class="text-xs text-slate-400">Final Year Projects, Web Systems & CVs — Delivered Fast.</p>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-400">
+        <a href="#services" class="hover:text-emeraldAccent transition-colors">Services</a>
+        <a href="#portfolio" class="hover:text-emeraldAccent transition-colors">Portfolio</a>
+        <a href="#process" class="hover:text-emeraldAccent transition-colors">How It Works</a>
+        <a href="#faq" class="hover:text-emeraldAccent transition-colors">FAQ</a>
+        <a href="#contact" class="hover:text-emeraldAccent transition-colors">Contact</a>
+      </div>
+
+      <!-- Direct Call, Email & WhatsApp Links -->
+      <div class="flex items-center gap-3">
+        <a id="footerCallLink" href="tel:+256766492258" title="Direct Calls Only: 0766492258" aria-label="Direct Calls Only 0766492258" class="w-10 h-10 rounded-xl bg-obsidian border border-borderDark hover:border-cyanAccent text-slate-300 hover:text-cyanAccent flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a id="footerEmailLink" href="mailto:edemajoel692@gmail.com" title="Email: edemajoel692@gmail.com" aria-label="Email FastTrack Tech UG" class="w-10 h-10 rounded-xl bg-obsidian border border-borderDark hover:border-cyanAccent text-slate-300 hover:text-cyanAccent flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a id="footerWhatsappLink" href="https://wa.me/256783816444?text=Hello%20FastTrack%20Tech%20UG%2C%20I%20would%20like%20to%20inquire%20about%20a%20project." target="_blank" rel="noopener noreferrer" title="WhatsApp Messages Only: 0783816444" aria-label="WhatsApp Messages Only 0783816444" class="w-10 h-10 rounded-xl bg-obsidian border border-borderDark hover:border-emeraldAccent text-slate-300 hover:text-emeraldAccent flex items-center justify-center transition-colors">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto mt-8 pt-6 border-t border-borderDark/70 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+      <p>&copy; <span id="currentYear"></span> FastTrack Tech UG. All rights reserved.</p>
+      <p>Calls Only: 0766492258 • WhatsApp Only: 0783816444</p>
+    </div>
+  </footer>
+
+  <!-- EMAIL FORWARDING SETUP MODAL (For Site Owner) -->
+  <div id="setupModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-card border border-borderDark rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl relative">
+      <button onclick="closeSetupModal()" aria-label="Close modal" class="absolute top-5 right-5 text-slate-400 hover:text-white p-1.5">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-10 h-10 rounded-xl bg-cyanAccent/15 text-cyanAccent flex items-center justify-center">
+          <i class="fa-solid fa-envelope-open-text"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-lg text-white">Direct Email Pipeline Settings</h3>
+          <p class="text-xs text-slate-400">Built-in FormSubmit AJAX is active by default for edemajoel692@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="text-xs text-slate-300 space-y-2 bg-obsidian border border-borderDark rounded-xl p-4 mb-5">
+        <p class="text-emeraldAccent font-semibold"><i class="fa-solid fa-bolt mr-1"></i> Zero-Setup Default Active:</p>
+        <p class="leading-relaxed text-slate-400">
+          Your form already sends inquiries silently in the background to <strong>edemajoel692@gmail.com</strong> via AJAX without redirecting visitors. (Note: On your very first submission, check <strong>edemajoel692@gmail.com</strong> once to click FormSubmit's 1-click activation link). Optionally, paste a <a href="https://web3forms.com" target="_blank" rel="noopener noreferrer" class="text-cyanAccent underline font-semibold">Web3Forms</a> Access Key below to switch providers.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <div>
+          <label for="modalAccessKey" class="block text-xs font-semibold text-slate-300 mb-1.5">Optional Web3Forms Access Key <span class="text-slate-500 font-normal">(Leave blank for built-in AJAX)</span></label>
+          <input type="text" id="modalAccessKey" placeholder="Optional: e.g., 8f9a2b1c-4d5e-6f7a-8b9c-0d1e2f3a4b5c"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderDark text-white text-sm focus:outline-none focus:border-cyanAccent" />
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="modalOwnerEmail" class="block text-xs font-semibold text-slate-300 mb-1.5">Recipient Email</label>
+            <input type="email" id="modalOwnerEmail" value="edemajoel692@gmail.com"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderDark text-white text-sm focus:outline-none focus:border-cyanAccent" />
+          </div>
+          <div>
+            <label for="modalWhatsapp" class="block text-xs font-semibold text-slate-300 mb-1.5">WhatsApp Messages Only</label>
+            <input type="text" id="modalWhatsapp" value="256783816444" placeholder="256783816444"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderDark text-white text-sm focus:outline-none focus:border-cyanAccent" />
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeSetupModal()" class="px-4 py-2.5 rounded-xl border border-borderDark text-slate-300 text-xs font-semibold hover:text-white">
+            Cancel
+          </button>
+          <button type="button" onclick="saveOwnerConfig()" class="px-5 py-2.5 rounded-xl bg-emeraldAccent hover:bg-emerald-400 text-obsidian text-xs font-bold">
+            Save Settings
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Set current footer year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Portfolio Category Filtering
+    function filterPortfolio(category, clickedBtn) {
+      // Update button styles
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-emeraldAccent', 'text-obsidian');
+        btn.classList.add('text-slate-300');
+      });
+      clickedBtn.classList.add('bg-emeraldAccent', 'text-obsidian');
+      clickedBtn.classList.remove('text-slate-300');
+
+      // Show/hide cards
+      document.querySelectorAll('.project-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(button) {
+      const item = button.closest('.faq-item');
+      const content = item.querySelector('.faq-content');
+      const icon = button.querySelector('i');
+
+      const isHidden = content.classList.contains('hidden');
+      // Close all others for clean UX
+      document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+      document.querySelectorAll('.faq-item button i').forEach(i => i.classList.remove('rotate-180'));
+
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+      }
+    }
+
+    // Helper: Select Service Category from Service Cards
+    function selectService(serviceValue) {
+      const select = document.getElementById('serviceCategory');
+      if (select) select.value = serviceValue;
+    }
+
+    // Helper: Prefill Message from Portfolio Cards
+    function prefillProject(projectName) {
+      const messageBox = document.getElementById('projectMessage');
+      if (messageBox) {
+        messageBox.value = `Hello FastTrack Tech UG, I am interested in a system similar to "${projectName}". Here are my specific requirements and deadline: `;
+      }
+    }
+
+    // Owner Setup Modal Controls
+    const setupModal = document.getElementById('setupModal');
+    function openSetupModal() {
+      setupModal.classList.remove('hidden');
+    }
+    function closeSetupModal() {
+      setupModal.classList.add('hidden');
+    }
+
+    // Load saved configuration from localStorage if available
+    function loadOwnerConfig() {
+      try {
+        const savedKey = localStorage.getItem('ft_web3_key') || '';
+        const savedEmail = localStorage.getItem('ft_owner_email') || 'edemajoel692@gmail.com';
+        const savedWhatsapp = localStorage.getItem('ft_owner_wa') || '256783816444';
+
+        document.getElementById('web3AccessKey').value = savedKey;
+        document.getElementById('modalAccessKey').value = savedKey;
+
+        const banner = document.getElementById('setupBanner');
+        if (banner) {
+          const modeLabel = (savedKey && savedKey !== 'YOUR_WEB3FORMS_ACCESS_KEY')
+            ? 'Web3Forms Direct API Active'
+            : 'Direct On-Site Email Delivery Active';
+          banner.innerHTML = `
+            <div class="flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-emeraldAccent text-sm mt-0.5"></i>
+              <div>
+                <p class="font-semibold text-white">${modeLabel}</p>
+                <p class="mt-1 text-slate-300 leading-relaxed">
+                  All inquiries submitted on this form are delivered silently in the background to <span class="text-cyanAccent font-semibold">${escapeHtml(savedEmail)}</span>—clients never leave your website.
+                </p>
+                <button onclick="openSetupModal()" class="mt-2.5 inline-flex items-center gap-1.5 text-cyanAccent font-semibold hover:underline">
+                  <i class="fa-solid fa-sliders"></i>
+                  <span>Configure Delivery Settings &rarr;</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }
+
+        if (savedEmail) {
+          const emailEl = document.getElementById('displayOwnerEmail');
+          emailEl.textContent = savedEmail;
+          emailEl.href = `mailto:${savedEmail}`;
+          document.getElementById('footerEmailLink').href = `mailto:${savedEmail}`;
+          document.getElementById('modalOwnerEmail').value = savedEmail;
+        }
+        if (savedWhatsapp) {
+          const cleanWa = savedWhatsapp.replace(/\D/g, '');
+          document.getElementById('whatsappDirectBtn').href = `https://wa.me/${cleanWa}?text=Hello%20FastTrack%20Tech%20UG%2C%20I%20would%20like%20to%20inquire%20about%20a%20project.`;
+          document.getElementById('footerWhatsappLink').href = `https://wa.me/${cleanWa}?text=Hello%20FastTrack%20Tech%20UG%2C%20I%20would%20like%20to%20inquire%20about%20a%20project.`;
+          document.getElementById('modalWhatsapp').value = cleanWa;
+        }
+      } catch (e) {
+        console.warn('Local storage unavailable', e);
+      }
+    }
+
+    function saveOwnerConfig() {
+      const keyVal = document.getElementById('modalAccessKey').value.trim();
+      const emailVal = document.getElementById('modalOwnerEmail').value.trim() || 'edemajoel692@gmail.com';
+      const waVal = document.getElementById('modalWhatsapp').value.trim() || '256783816444';
+
+      try {
+        localStorage.setItem('ft_web3_key', keyVal);
+        localStorage.setItem('ft_owner_email', emailVal);
+        localStorage.setItem('ft_owner_wa', waVal);
+      } catch (e) {
+        console.warn('Could not save to localStorage', e);
+      }
+
+      loadOwnerConfig();
+      closeSetupModal();
+    }
+
+    loadOwnerConfig();
+
+    // Generate a clean Inquiry Reference ID (e.g., FT-2026-8492)
+    function generateReferenceId() {
+      const year = new Date().getFullYear();
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      return `FT-${year}-${randomNum}`;
+    }
+
+    // Reset form view so user can send another inquiry directly on the page
+    function resetInquiryView() {
+      const form = document.getElementById('inquiryForm');
+      const feedback = document.getElementById('formFeedback');
+      form.reset();
+      feedback.classList.add('hidden');
+      feedback.innerHTML = '';
+      form.classList.remove('hidden');
+    }
+
+    // Silent On-Page AJAX Form Submission (100% inside the webpage — zero mailto: or WhatsApp redirects)
+    const inquiryForm = document.getElementById('inquiryForm');
+    const formFeedback = document.getElementById('formFeedback');
+    const submitBtn = document.getElementById('submitBtn');
+
+    inquiryForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      // Gather form values
+      const clientEmail = document.getElementById('clientEmail').value.trim();
+      const clientName = document.getElementById('clientName').value.trim();
+      const clientPhone = document.getElementById('clientPhone').value.trim();
+      const serviceCat = document.getElementById('serviceCategory').value;
+      const budgetUgx = document.getElementById('budgetRange').value;
+      const deadlineVal = document.getElementById('deadline').value.trim();
+      const projectMsg = document.getElementById('projectMessage').value.trim();
+      document.getElementById('replyToHidden').value = clientEmail;
+
+      const accessKey = document.getElementById('web3AccessKey').value.trim();
+      const recipientEmail = document.getElementById('modalOwnerEmail').value.trim() || 'edemajoel692@gmail.com';
+      const refId = generateReferenceId();
+
+      // Loading State
+      const originalBtnHTML = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Sending Inquiry Directly...</span>`;
+      formFeedback.classList.add('hidden');
+
+      try {
+        let response;
+        let result;
+
+        if (accessKey && accessKey !== 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          // Option A: User configured a custom Web3Forms Access Key
+          const formData = new FormData(inquiryForm);
+          formData.append('reference_id', refId);
+          response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: formData
+          });
+          result = await response.json();
+          if (!result.success) {
+            throw new Error(result.message || 'Web3Forms delivery failed');
+          }
+        } else {
+          // Option B (Default Built-In): Seamless FormSubmit.co AJAX Endpoint — works out of the box with zero API key setup
+          const payload = {
+            _subject: `[${refId}] New ${serviceCat} Inquiry — FastTrack Tech UG`,
+            _replyto: clientEmail,
+            _template: 'table',
+            _captcha: 'false',
+            Reference_ID: refId,
+            Client_Name: clientName,
+            Client_Email: clientEmail,
+            Phone_or_WhatsApp: clientPhone || 'Not provided',
+            Service_Category: serviceCat,
+            Estimated_Budget_UGX: budgetUgx,
+            Target_Deadline: deadlineVal,
+            Project_Details: projectMsg
+          };
+
+          response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(recipientEmail)}`, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+
+          result = await response.json();
+          if (!response.ok || (result.success !== 'true' && result.success !== true)) {
+            throw new Error(result.message || 'Direct email submission failed');
+          }
+        }
+
+        // Hide form and display rich On-Page Confirmation Card with Reference ID & Summary
+        inquiryForm.classList.add('hidden');
+        formFeedback.className = 'p-6 sm:p-7 rounded-2xl border border-emeraldAccent/40 bg-obsidian/90 text-slate-200 space-y-5';
+        formFeedback.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-borderDark">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-xl bg-emeraldAccent/20 text-emeraldAccent flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <div>
+                <h4 class="font-display font-bold text-white text-lg">Inquiry Delivered Successfully!</h4>
+                <p class="text-xs text-slate-400">Sent directly to <span class="text-cyanAccent font-medium">${escapeHtml(recipientEmail)}</span></p>
+              </div>
+            </div>
+            <div class="bg-card border border-emeraldAccent/30 px-3.5 py-2 rounded-xl self-start sm:self-center">
+              <span class="block text-[10px] uppercase tracking-wider text-slate-400">Reference ID</span>
+              <span class="font-mono font-bold text-emeraldAccent text-sm">${escapeHtml(refId)}</span>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Thank you, <strong class="text-white">${escapeHtml(clientName)}</strong>. Your project details have been received by <strong class="text-white">FastTrack Tech UG</strong>. We will review your requirements and reply directly to <strong class="text-cyanAccent">${escapeHtml(clientEmail)}</strong> with your quote and timeline.
+          </p>
+
+          <!-- Summary of Submitted Inquiry -->
+          <div class="bg-card border border-borderDark rounded-xl p-4 space-y-2.5 text-xs">
+            <p class="font-display font-bold uppercase tracking-wider text-slate-400 text-[11px] mb-2">Submitted Inquiry Summary</p>
+            <div class="grid sm:grid-cols-2 gap-2.5">
+              <div>
+                <span class="text-slate-500 block">Service Category</span>
+                <span class="text-white font-semibold">${escapeHtml(serviceCat)}</span>
+              </div>
+              <div>
+                <span class="text-slate-500 block">Estimated Budget</span>
+                <span class="text-emeraldAccent font-semibold">${escapeHtml(budgetUgx)}</span>
+              </div>
+              <div>
+                <span class="text-slate-500 block">Target Deadline</span>
+                <span class="text-white font-semibold">${escapeHtml(deadlineVal)}</span>
+              </div>
+              <div>
+                <span class="text-slate-500 block">Reply Email</span>
+                <span class="text-cyanAccent font-semibold">${escapeHtml(clientEmail)}</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-borderDark/70">
+              <span class="text-slate-500 block mb-1">Project Description</span>
+              <p class="text-slate-300 whitespace-pre-line leading-relaxed">${escapeHtml(projectMsg)}</p>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <span class="text-xs text-slate-400">
+              <i class="fa-solid fa-clock text-emeraldAccent mr-1"></i> Typical email response time: under 2 hours
+            </span>
+            <button type="button" onclick="resetInquiryView()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-emeraldAccent hover:bg-emerald-400 text-obsidian font-display font-bold text-xs transition-all flex items-center justify-center gap-2">
+              <i class="fa-solid fa-plus"></i>
+              <span>Send Another Message</span>
+            </button>
+          </div>
+        `;
+        formFeedback.classList.remove('hidden');
+        formFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      } catch (error) {
+        formFeedback.className = 'mt-6 p-5 rounded-xl border border-rose-500/40 bg-rose-500/10 text-slate-200 text-sm';
+        formFeedback.innerHTML = `
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-triangle-exclamation text-rose-400 text-xl mt-0.5"></i>
+            <div>
+              <h4 class="font-display font-bold text-white text-base">Network Error — Message Not Sent</h4>
+              <p class="mt-1 text-slate-300 text-xs leading-relaxed">
+                We couldn't reach the mail server right now. Please check your internet connection and click <strong>Send Inquiry Directly</strong> again, or reach us via <strong>Direct Calls Only: 0766492258</strong> or <strong>WhatsApp Messages Only: 0783816444</strong>.
+              </p>
+            </div>
+          </div>
+        `;
+        formFeedback.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHTML;
+      }
+    });
+
+    // Basic XSS sanitization for feedback display
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+  </script>
+</body>
+</html>
